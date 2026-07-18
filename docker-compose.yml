@@ -7,8 +7,8 @@ services:
       dockerfile: Dockerfile
     container_name: vulnscope-service
     ports:
-      - "3000:3000"
+      - "4000:4000"
     environment:
-      - PORT=3000
+      - PORT=4000
       - NVD_BASE_URL=https://services.nvd.nist.gov/rest/json/cves/2.0
     restart: unless-stopped
